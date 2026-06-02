@@ -1,11 +1,16 @@
 .formContainer {
 	display: flex;
-	flex-direction: column;
 	justify-content: center;
 	gap: 24px;
 	align-items: center;
 }
 
-.formContainer.label {
-	text-align: left;
+label,
+input {
+	display: flex;
+	justify-content: right;
+}
+
+input {
+	height: 18px;
 }

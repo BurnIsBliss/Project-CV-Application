@@ -15,26 +15,24 @@ function Basic() {
 			<div className="formContainer">
 				<div>
 					<label htmlFor="name">Enter you name: </label>
-					<input type="text" placeholder="John Doe" id="name" />
+					<label htmlFor="email">Enter your email ID: </label>
+					<label htmlFor="phone">Enter your phone number: </label>
 				</div>
 				<div>
-					<label htmlFor="email">Enter your email ID: </label>
+					<input type="text" placeholder="John Doe" id="name" />
 					<input
 						type="email"
 						id="email"
 						placeholder="john.doe@xyz.com"
 					/>
-				</div>
-				<div>
-					<label htmlFor="phone">Enter your phone number: </label>
 					<input
 						type="text"
 						id="phone"
 						placeholder="+1-123-123-1234"
 					/>
 				</div>
-				<ButtonContainer />
 			</div>
+			<ButtonContainer />
 		</>
 	);
 }
