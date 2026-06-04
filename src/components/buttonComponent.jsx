@@ -1,14 +1,11 @@
 import "../styles/buttonContainer.css";
 
-function ButtonContainer() {
-	return (
-		<>
-			<div className="buttonContainer">
-				<button>Edit</button>
-				<button>Submit</button>
-			</div>
-		</>
-	);
+function ButtonSubmit() {
+	return <button>Submit</button>;
 }
 
-export default ButtonContainer;
+function ButtonEdit({ buttonName = "Edit" }) {
+	return <button>{buttonName}</button>;
+}
+
+export { ButtonSubmit, ButtonEdit };

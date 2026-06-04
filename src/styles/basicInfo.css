@@ -3,7 +3,7 @@
 	justify-content: center;
 	gap: 24px;
 	align-items: center;
-	height: 35vh;
+	height: 150px;
 	font-size: 18px;
 }
 
@@ -16,4 +16,21 @@ input {
 
 input {
 	height: 18px;
+}
+
+.mainContainer,
+.enclosingContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.valueDisplay {
+	padding: 25px;
+	border: 2px solid red;
+	width: 250px;
+}
+
+.valueDisplay > * {
+	margin-bottom: 10px;
 }
