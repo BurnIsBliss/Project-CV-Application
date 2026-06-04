@@ -1,3 +1,5 @@
+import "../styles/buttonContainer.css";
+
 function ButtonContainer() {
 	return (
 		<>
