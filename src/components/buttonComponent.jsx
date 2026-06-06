@@ -1,11 +1,11 @@
 import "../styles/buttonContainer.css";
 
-function ButtonSubmit() {
-	return <button>Submit</button>;
+function ButtonSubmit({ perform }) {
+	return <button onClick={perform}>Submit</button>;
 }
 
-function ButtonEdit({ buttonName = "Edit" }) {
-	return <button>{buttonName}</button>;
+function ButtonEdit({ buttonName = "Edit", perform }) {
+	return <button onClick={perform}>{buttonName}</button>;
 }
 
 export { ButtonSubmit, ButtonEdit };
