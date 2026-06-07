@@ -31,6 +31,11 @@ input {
 	width: 250px;
 }
 
+.valueDisplay > div {
+	width: 100%;
+	text-align: left;
+}
+
 .valueDisplay > * {
 	margin-bottom: 10px;
 }
