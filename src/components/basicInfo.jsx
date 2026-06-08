@@ -17,7 +17,7 @@ function Basic() {
 				<div className="mainContainer">
 					<div className="formContainer">
 						<div>
-							<label htmlFor="name">Enter you name: </label>
+							<label htmlFor="name">Enter your name: </label>
 							<label htmlFor="email">Enter your email ID: </label>
 							<label htmlFor="phone">
 								Enter your phone number:{" "}

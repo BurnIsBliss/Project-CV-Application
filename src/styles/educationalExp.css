@@ -1,11 +1,17 @@
 .mainContainer1,
-.enclosingContainer1 {
+.enclosingContainer1,
+.mainContainer2 {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 }
 
-.mainContainer1 {
+.enclosingContainer1 {
+	margin: 20px 0;
+}
+
+.mainContainer1,
+.mainContainer2 {
 	border: 2px solid green;
 	padding: 25px;
 	text-align: left;
@@ -15,4 +21,12 @@
 
 .mainContainer1 > div {
 	width: 100%;
+}
+
+.formContainer1 {
+	display: flex;
+}
+
+.mainContainer2 {
+	width: 500px;
 }

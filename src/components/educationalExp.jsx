@@ -1,7 +1,3 @@
-// Section should include fields to add school name, title of study and date of study for both high school and college.
-
-// Need an edit and submit button, for all sections or for whole CV
-
 // Submit button should submit the form and display those values within the input field in {HTML elements}
 
 // The edit button should add back (display) the input fields, with the previously displayed information as values. In those input fields, you should be able to edit and resubmit the content.
@@ -16,14 +12,74 @@ function EducationalExp() {
 	const [valueObject, setValueObject] = useState({
 		collegeName: "XYZ College",
 		collegeTitle: "College Title",
-		dateCollege: "01-03-22",
+		dateCollege: "01-03-2022",
 		schoolName: "ABC School",
 		schoolTitle: "School Title",
 		dateSchool: "03-01-2019",
 	});
 
 	if (!isEdit) {
-		return;
+		return (
+			<>
+				<div className="mainContainer2">
+					<div className="formContainer1">
+						<div>
+							<label htmlFor="collegeName">
+								Enter your college name:
+							</label>
+							<label htmlFor="collegeTitle">
+								Enter your graduation degree:
+							</label>
+							<label htmlFor="dateCollege">
+								Enter your college graduation date:
+							</label>
+							<label htmlFor="schoolName">
+								Enter you school name:
+							</label>
+							<label htmlFor="schoolTitle">
+								Enter your school title:
+							</label>
+							<label htmlFor="dateSchool">
+								Enter your school graduation date:
+							</label>
+						</div>
+						<div>
+							<input
+								type="text"
+								defaultValue={valueObject.collegeName}
+								id="collegeName"
+							/>
+							<input
+								type="text"
+								defaultValue={valueObject.collegeTitle}
+								id="collegeTitle"
+							/>
+							<input
+								type="text"
+								defaultValue={valueObject.dateCollege}
+								id="dateCollege"
+							/>
+							<input
+								type="text"
+								defaultValue={valueObject.schoolName}
+								id="schoolName"
+							/>
+							<input
+								type="text"
+								defaultValue={valueObject.schoolTitle}
+								id="schoolTitle"
+							/>
+							<input
+								type="text"
+								defaultValue={valueObject.dateSchool}
+								id="dateSchool"
+							/>
+						</div>
+					</div>
+					<ButtonSubmit perform={submitFunctionality} />
+				</div>
+			</>
+		);
 	}
 	return (
 		<>
@@ -40,7 +96,7 @@ function EducationalExp() {
 						<div>{valueObject.dateSchool}</div>
 					</div>
 					<ButtonEdit
-						buttonName="Edit Sect"
+						buttonName="Edit Section"
 						perform={editFunctionality}
 					/>
 				</div>
@@ -50,6 +106,26 @@ function EducationalExp() {
 
 	function editFunctionality() {
 		setIsEdit(false);
+	}
+
+	function submitFunctionality(e) {
+		e.preventDefault();
+		const newCollegeName = document.querySelector("#collegeName").value;
+		const newCollegeTitle = document.querySelector("#collegeTitle").value;
+		const newDateCollege = document.querySelector("#dateCollege").value;
+		const newSchoolName = document.querySelector("#schoolName").value;
+		const newSchoolTitle = document.querySelector("#schoolTitle").value;
+		const newDateSchool = document.querySelector("#dateSchool").value;
+		const newValueObject = {
+			collegeName: newCollegeName,
+			collegeTitle: newCollegeTitle,
+			dateCollege: newDateCollege,
+			schoolName: newSchoolName,
+			schoolTitle: newSchoolTitle,
+			dateSchool: newDateSchool,
+		};
+		setValueObject(newValueObject);
+		setIsEdit(true);
 	}
 }
 
