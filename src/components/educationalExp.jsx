@@ -1,8 +1,3 @@
-// Submit button should submit the form and display those values within the input field in {HTML elements}
-
-// The edit button should add back (display) the input fields, with the previously displayed information as values. In those input fields, you should be able to edit and resubmit the content.
-
-// Heavy use of state and props.
 import "../styles/educationalExp.css";
 import { useState } from "react";
 import { ButtonEdit, ButtonSubmit } from "./buttonComponent";
@@ -21,62 +16,64 @@ function EducationalExp() {
 	if (!isEdit) {
 		return (
 			<>
-				<div className="mainContainer2">
-					<div className="formContainer1">
-						<div>
-							<label htmlFor="collegeName">
-								Enter your college name:
-							</label>
-							<label htmlFor="collegeTitle">
-								Enter your graduation degree:
-							</label>
-							<label htmlFor="dateCollege">
-								Enter your college graduation date:
-							</label>
-							<label htmlFor="schoolName">
-								Enter you school name:
-							</label>
-							<label htmlFor="schoolTitle">
-								Enter your school title:
-							</label>
-							<label htmlFor="dateSchool">
-								Enter your school graduation date:
-							</label>
+				<div className="enclosingContainer2">
+					<div className="mainContainer2">
+						<div className="formContainer1">
+							<div>
+								<label htmlFor="collegeName">
+									Enter your college name:
+								</label>
+								<label htmlFor="collegeTitle">
+									Enter your graduation degree:
+								</label>
+								<label htmlFor="dateCollege">
+									Enter your college graduation date:
+								</label>
+								<label htmlFor="schoolName">
+									Enter you school name:
+								</label>
+								<label htmlFor="schoolTitle">
+									Enter your school title:
+								</label>
+								<label htmlFor="dateSchool">
+									Enter your school graduation date:
+								</label>
+							</div>
+							<div>
+								<input
+									type="text"
+									defaultValue={valueObject.collegeName}
+									id="collegeName"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.collegeTitle}
+									id="collegeTitle"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.dateCollege}
+									id="dateCollege"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.schoolName}
+									id="schoolName"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.schoolTitle}
+									id="schoolTitle"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.dateSchool}
+									id="dateSchool"
+								/>
+							</div>
 						</div>
-						<div>
-							<input
-								type="text"
-								defaultValue={valueObject.collegeName}
-								id="collegeName"
-							/>
-							<input
-								type="text"
-								defaultValue={valueObject.collegeTitle}
-								id="collegeTitle"
-							/>
-							<input
-								type="text"
-								defaultValue={valueObject.dateCollege}
-								id="dateCollege"
-							/>
-							<input
-								type="text"
-								defaultValue={valueObject.schoolName}
-								id="schoolName"
-							/>
-							<input
-								type="text"
-								defaultValue={valueObject.schoolTitle}
-								id="schoolTitle"
-							/>
-							<input
-								type="text"
-								defaultValue={valueObject.dateSchool}
-								id="dateSchool"
-							/>
-						</div>
+						<ButtonSubmit perform={submitFunctionality} />
 					</div>
-					<ButtonSubmit perform={submitFunctionality} />
 				</div>
 			</>
 		);

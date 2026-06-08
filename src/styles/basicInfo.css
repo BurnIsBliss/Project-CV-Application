@@ -3,18 +3,18 @@
 	justify-content: center;
 	gap: 24px;
 	align-items: center;
-	height: 150px;
+	height: 148px;
 	font-size: 18px;
 }
 
-label,
-input {
+.formContainer label,
+.formContainer input {
 	display: flex;
 	justify-content: right;
 	margin-bottom: 12px;
 }
 
-input {
+.formContainer input {
 	height: 18px;
 }
 
