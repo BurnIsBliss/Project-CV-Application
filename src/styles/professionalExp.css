@@ -1,0 +1,19 @@
+.enclosingContainer3,
+.valueDisplay3 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	font-size: 18px;
+}
+
+.valueDisplay3 {
+	margin-bottom: 20px;
+	border: 2px solid blue;
+	width: 250px;
+	padding: 25px;
+}
+
+.valueDisplay3 div {
+	width: 100%;
+	margin-bottom: 15px;
+}

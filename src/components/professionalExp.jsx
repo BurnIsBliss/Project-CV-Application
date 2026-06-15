@@ -14,11 +14,41 @@ import { ButtonEdit, ButtonSubmit } from "./buttonComponent";
 
 function ProfessionalExp() {
 	const [isEdit, setIsEdit] = useState(true);
+	const [valueObject, setValueObject] = useState({
+		companyName: "Reputation Inc. Pvt. Ltd.",
+		positionTitle: "Chief Economist",
+		dateOfJoining: "18-08-2024",
+		dateOfLeaving: "20-09-2025",
+		mainResponsibilities: "- Worked closely with the founder",
+	});
 	if (!isEdit) {
-		const a = 1;
+		console.log("h1");
 	}
 
-	return <></>;
+	return (
+		<>
+			<div className="enclosingContainer3">
+				<div className="mainContainer3 valueDisplay3">
+					<div>{valueObject.companyName}</div>
+					<div>{valueObject.positionTitle}</div>
+					<div>
+						{valueObject.dateOfJoining} -{" "}
+						{valueObject.dateOfLeaving}
+					</div>
+					<div>{valueObject.mainResponsibilities}</div>
+
+					<ButtonEdit
+						buttonName="Edit Section"
+						perform={editFunctionality}
+					/>
+				</div>
+			</div>
+		</>
+	);
+
+	function editFunctionality() {
+		setIsEdit(false);
+	}
 }
 
 export default ProfessionalExp;
