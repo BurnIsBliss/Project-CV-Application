@@ -17,3 +17,48 @@
 	width: 100%;
 	margin-bottom: 15px;
 }
+
+.formContainer2,
+.formContainer2 div {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.formContainer2 {
+	gap: 20px;
+	font-size: 18px;
+	margin-bottom: 20px;
+}
+
+.formContainer2 div {
+	flex-direction: column;
+	gap: 20px;
+}
+
+.formContainer2 label {
+	text-align: right;
+}
+
+.mainContainer4 {
+	padding: 25px;
+	width: 500px;
+	text-align: center;
+}
+
+.enclosingContainer4 {
+	display: flex;
+	justify-content: center;
+}
+
+.formContainer2 input {
+	width: 164px;
+}
+
+.formContainer2 div:nth-child(2) {
+	gap: 20px;
+}
+
+textarea {
+	height: 20px;
+}

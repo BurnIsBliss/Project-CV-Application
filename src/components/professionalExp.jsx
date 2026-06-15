@@ -1,5 +1,3 @@
-// Section should input and edit fields related to professional experiences like company name, position title, main responsibilities, date of joining and end date.
-
 // Need an edit and submit button, for all sections or for whole CV
 
 // Submit button should submit the form and display those values within the input field in {HTML elements}
@@ -19,10 +17,65 @@ function ProfessionalExp() {
 		positionTitle: "Chief Economist",
 		dateOfJoining: "18-08-2024",
 		dateOfLeaving: "20-09-2025",
-		mainResponsibilities: "- Worked closely with the founder",
+		mainResponsibilities: "- Worked closely with the founder.",
 	});
 	if (!isEdit) {
-		console.log("h1");
+		return (
+			<>
+				<div className="enclosingContainer4">
+					<div className="mainContainer4">
+						<div className="formContainer2">
+							<div>
+								<label htmlFor="companyName">
+									Enter your company name:
+								</label>
+								<label htmlFor="positionTitle">
+									Enter your position title:
+								</label>
+								<label htmlFor="dateOfJoining">
+									Enter your date of joining:
+								</label>
+								<label htmlFor="dateOfLeaving">
+									Enter your date of leaving:
+								</label>
+								<label htmlFor="mainResponsibilities">
+									Mention your responsibilities:
+								</label>
+							</div>
+							<div>
+								<input
+									type="text"
+									defaultValue={valueObject.companyName}
+									id="companyName"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.positionTitle}
+									id="positionTitle"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.dateOfJoining}
+									id="dateOfJoining"
+								/>
+								<input
+									type="text"
+									defaultValue={valueObject.dateOfLeaving}
+									id="dateOfLeaving"
+								/>
+								<textarea
+									defaultValue={
+										valueObject.mainResponsibilities
+									}
+									id="mainResponsibilities"
+								/>
+							</div>
+						</div>
+						<ButtonSubmit perform={submitFunctionality} />
+					</div>
+				</div>
+			</>
+		);
 	}
 
 	return (
@@ -49,6 +102,8 @@ function ProfessionalExp() {
 	function editFunctionality() {
 		setIsEdit(false);
 	}
+
+	function submitFunctionality() {}
 }
 
 export default ProfessionalExp;
