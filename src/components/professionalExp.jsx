@@ -103,7 +103,26 @@ function ProfessionalExp() {
 		setIsEdit(false);
 	}
 
-	function submitFunctionality() {}
+	function submitFunctionality(e) {
+		e.preventDefault();
+		const newCompanyName = document.querySelector("#companyName").value;
+		const newPositionTitle = document.querySelector("#positionTitle").value;
+		const newDOJ = document.querySelector("#dateOfJoining").value;
+		const newDOL = document.querySelector("#dateOfLeaving").value;
+		const newResponsibilities = document.querySelector(
+			"#mainResponsibilities",
+		).value;
+
+		const newValueObject = {
+			companyName: newCompanyName,
+			positionTitle: newPositionTitle,
+			dateOfJoining: newDOJ,
+			dateOfLeaving: newDOL,
+			mainResponsibilities: newResponsibilities,
+		};
+		setValueObject(newValueObject);
+		setIsEdit(true);
+	}
 }
 
 export default ProfessionalExp;
